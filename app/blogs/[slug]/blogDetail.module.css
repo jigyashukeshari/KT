@@ -1,0 +1,179 @@
+.page {
+  padding-top: var(--header-height);
+  background: var(--bg-base);
+  min-height: 100vh;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background-color: #0f2444;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.heroInner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  width: 100%;
+}
+
+.heroText {
+  max-width: 760px;
+  width: 100%;
+}
+
+.heroBadge {
+  display: inline-block;
+  background: linear-gradient(135deg, #d4af37, #f5d76e);
+  color: #000;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  margin-bottom: 18px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+}
+
+.heroTitle {
+  font-family: var(--font-poppins);
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  font-weight: 700;
+  margin-bottom: 14px;
+  line-height: 1.15;
+}
+
+.heroSubtitle {
+  font-size: clamp(0.95rem, 2vw, 1.1rem);
+  opacity: 0.85;
+  line-height: 1.7;
+  max-width: 520px;
+  margin: 0 auto 12px;
+}
+
+.date {
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+.contentWrapper {
+  padding: 80px 0;
+}
+
+.content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.lead {
+  font-size: 1.5rem;
+  line-height: 1.5;
+  color: var(--text-primary);
+  margin-bottom: 40px;
+  font-family: var(--font-poppins);
+}
+
+.body {
+  font-size: 1.125rem;
+  line-height: 1.8;
+  color: var(--text-secondary);
+}
+
+.body p {
+  margin-bottom: 24px;
+}
+
+/* Simulate Tailwind classes used in TSX if I didn't replace them all */
+.body h2 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin: 32px 0 16px;
+  color: var(--text-primary);
+}
+
+.body h3 {
+  font-size: 1.35rem;
+  font-weight: 600;
+  margin: 24px 0 12px;
+  color: var(--text-primary);
+}
+
+.body blockquote {
+  border-left: 4px solid var(--accent-secondary);
+  padding-left: 20px;
+  font-style: italic;
+  color: #555;
+  margin: 30px 0;
+}
+
+@media (max-width: 768px) {
+  .heroSubtitle {
+    margin: 0 auto 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .heroTitle {
+    font-size: 1.65rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero {
+    min-height: calc(100vh - var(--header-height));
+  }
+}
+
+/* Tables in post content (e.g. seasons, routes) */
+.body table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 24px 0;
+  font-size: 0.95rem;
+  display: block;
+  overflow-x: auto;
+}
+
+.body th,
+.body td {
+  border: 1px solid var(--border-color, #e2e8f0);
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.body th {
+  background: var(--bg-secondary, #f1f5f9);
+  font-weight: 600;
+}
+
+/* Banner sized to its content so the first row of the page shows above the fold */
+.hero {
+  aspect-ratio: auto;
+  min-height: clamp(320px, 48vh, 460px);
+  padding-block: 56px;
+}
+
+@media (max-width: 767px) {
+  .hero {
+    aspect-ratio: auto;
+    min-height: 0;
+    padding-block: 48px 40px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero {
+    min-height: clamp(360px, 50vh, 480px);
+  }
+}

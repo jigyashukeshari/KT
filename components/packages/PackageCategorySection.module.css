@@ -1,0 +1,271 @@
+/* ═══════════════════════════════════════════
+   PackageCategorySection — Carousel Layout
+   ═══════════════════════════════════════════ */
+
+/* ── Section wrapper ── */
+.section {
+  padding: 48px 0 56px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.section:last-child {
+  border-bottom: none;
+}
+
+/* Featured section gets a warm highlight bg */
+.featuredSection {
+  background: linear-gradient(135deg, #fffbf0 0%, #fff8e7 100%);
+  border-radius: 20px;
+  padding: 40px 32px 48px;
+  margin-bottom: 8px;
+  border: 1px solid rgba(234, 179, 8, 0.18);
+}
+
+/* ── Section header row ── */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 28px;
+  gap: 16px;
+}
+
+.titleWrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.title {
+  font-family: var(--font-poppins);
+  font-size: clamp(1.4rem, 2.5vw, 2rem);
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0;
+  line-height: 1.2;
+  border-left: 4px solid var(--accent-secondary);
+  padding-left: 14px;
+}
+
+.featuredSection .title {
+  border-left-color: #d97706;
+  color: #92400e;
+}
+
+.starIcon {
+  color: #d97706;
+  flex-shrink: 0;
+}
+
+.featuredBadge {
+  display: inline-flex;
+  align-items: center;
+  background: linear-gradient(135deg, #fef3c7, #fde68a);
+  color: #92400e;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 3px 10px;
+  border-radius: 20px;
+  border: 1px solid rgba(217, 119, 6, 0.3);
+  white-space: nowrap;
+}
+
+/* ── Navigation buttons ── */
+.navButtons {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.navBtn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1.5px solid #e5e7eb;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-primary);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+.navBtn:hover:not(:disabled) {
+  background: var(--accent-primary);
+  border-color: var(--accent-primary);
+  color: white;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+  transform: scale(1.08);
+}
+
+.navBtn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.navBtn:active:not(:disabled) {
+  transform: scale(0.95);
+}
+
+/* ── Carousel viewport (clips the overflowing track) ── */
+.viewport {
+  overflow: hidden;
+  cursor: grab;
+  user-select: none;
+}
+
+.viewport:active {
+  cursor: grabbing;
+}
+
+/* ── Sliding track ── */
+.track {
+  display: grid;
+  /* gridTemplateColumns and gap are set via inline styles from JS */
+  transition: transform 0.45s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  will-change: transform;
+}
+
+/* ── Dot indicators ── */
+.dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 24px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #d1d5db;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.dot:hover {
+  background: var(--accent-primary);
+  opacity: 0.6;
+}
+
+.dotActive {
+  background: var(--accent-primary);
+  width: 22px;
+  border-radius: 4px;
+}
+
+.featuredSection .dotActive {
+  background: #d97706;
+}
+
+/* ═══════════════════════════════════════════
+   Responsive
+   ═══════════════════════════════════════════ */
+
+@media (max-width: 1024px) {
+  .featuredSection {
+    padding: 32px 20px 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 32px 0 40px;
+  }
+
+  .featuredSection {
+    padding: 24px 16px 32px;
+    border-radius: 16px;
+  }
+
+  .header {
+    margin-bottom: 20px;
+  }
+
+  .navBtn {
+    width: 36px;
+    height: 36px;
+  }
+
+  .dots {
+    margin-top: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    flex-wrap: nowrap;
+    gap: 8px;
+    align-items: flex-start;
+  }
+
+  .titleWrap {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .dots {
+    margin-top: 14px;
+  }
+}
+
+.featuredBadge {
+  font-size: 12px;
+}
+
+/* Slider dots stay small visually but get a finger-sized hit area */
+.dot {
+  position: relative;
+}
+
+.dot::after {
+  content: "";
+  position: absolute;
+  inset: -14px -6px;
+}
+
+/* ---------- Token pass: category headers match the home page section titles ---------- */
+.section {
+  border-bottom: 1px solid var(--line);
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.4vw, 1.875rem);
+  color: var(--ink);
+  letter-spacing: -0.01em;
+  border-left: none;
+  padding-left: 0;
+}
+
+.featuredSection {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: calc(var(--radius) + 4px);
+  box-shadow: var(--shadow-card);
+}
+
+.featuredSection .title {
+  color: var(--ink);
+}
+
+.starIcon {
+  color: var(--leaf);
+}
+
+.featuredBadge {
+  background: var(--brand-tint);
+  color: var(--brand);
+}
+
+.featuredSection .dotActive {
+  background: var(--brand);
+}

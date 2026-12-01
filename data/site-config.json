@@ -1,0 +1,230 @@
+{
+  "website": {
+    "name": "Keshari Travels",
+    "tagline": "Your gateway to seamless journey",
+    "description": "Keshari Travels offers the best travel packages, hotel bookings, and personalized travel experiences across India and international destinations. Plan your dream vacation with us.",
+    "description2": "India–Nepal travel agency with offices in Gurugram and Raxaul. Tour packages, hotels, trains, flights and cabs, planned by one team.",
+    "foundedYear": "2024",
+    "registrationNumber": "REG123456789",
+    "logo_bg_rm": "/logo.png",
+    "logo_white": "/logo.jpeg",
+    "logo": "/keshari-logo.png"
+  },
+  "contact": {
+    "email": "info@kesharitravels.com",
+    "phone": "+91 8083721771",
+    "phone2": "+91 9238359953",
+    "whatsapp": "+91 808 372 1771",
+    "address": {
+      "street": "Sheetla Mata Mandir Road, Rajeev Nagar, Sector 13,",
+      "city": "Gurugram",
+      "state": "Haryana",
+      "country": "India",
+      "pincode": "122001"
+    },
+    "address2": {
+      "street": "Kaurihar Chowk, Raxaul, Est. Champaran",
+      "city": "Raxaul",
+      "state": "Bihar",
+      "country": "India",
+      "pincode": "845305"
+    },
+    "businessHours": {
+      "weekdays": "9:00 AM - 7:00 PM",
+      "saturday": "9:00 AM - 5:00 PM",
+      "sunday": "Closed"
+    }
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/profile.php?id=61573095027668",
+    "instagram": "https://www.instagram.com/kesharitravels/?hl=en",
+    "twitter": "https://x.com/KeshariTra3356?t=e1ddfqPE60HydYO4EOvYtw&s=09",
+    "linkedin": "https://www.linkedin.com/in/keshari-travels-7716b2351/",
+    "youtube": "https://youtube.com/@kesharitravels?si=8J6zLv301XkB3uDY"
+  },
+  "meta": {
+    "keywords": "travel agency, tour packages, hotel booking, international tours, domestic tours, vacation planning, travel deals",
+    "author": "Keshari Travels",
+    "ogType": "website",
+    "ogImage": "/images/og-image.jpg",
+    "twitterCard": "summary_large_image",
+    "twitterSite": "@KeshariTra3356"
+  },
+  "assets": {
+    "logo": "/images/logo.png",
+    "logoLight": "/images/logo-light.png",
+    "logoDark": "/images/logo-dark.png",
+    "favicon": "/favicon.ico",
+    "appleTouchIcon": "/apple-touch-icon.png"
+  },
+  "features": {
+    "packageCategories": [
+      "International Tours",
+      "Domestic Tours",
+      "Weekend Getaways",
+      "Honeymoon Packages",
+      "Adventure Tours",
+      "Pilgrimage Tours",
+      "Group Tours",
+      "Customized Tours"
+    ],
+    "services": [
+      "Tour Packages",
+      "Hotel Booking",
+      "Flight Booking",
+      "Visa Assistance",
+      "Travel Insurance",
+      "Car Rental",
+      "Cruise Booking",
+      "Travel Consultation"
+    ],
+    "destinations": {
+      "international": [
+        "Dubai",
+        "Thailand",
+        "Singapore",
+        "Maldives",
+        "Europe",
+        "USA",
+        "Australia",
+        "Bali"
+      ],
+      "domestic": [
+        "Goa",
+        "Kerala",
+        "Rajasthan",
+        "Kashmir",
+        "Himachal",
+        "Uttarakhand",
+        "Northeast India",
+        "Andaman"
+      ]
+    }
+  },
+  "legal": {
+    "termsUrl": "/terms",
+    "privacyUrl": "/privacy",
+    "cancellationUrl": "/cancellation",
+    "companyName": "Keshari Travels Pvt Ltd",
+    "gstNumber": "GST123456789"
+  },
+  "payment": {
+    "acceptedMethods": [
+      "Credit Card",
+      "Debit Card",
+      "UPI",
+      "Net Banking",
+      "Wallet"
+    ],
+    "currency": "INR",
+    "currencySymbol": "Rs."
+  },
+  "seo": {
+    "defaultTitle": "Keshari Travels - Best Travel Agency for Tour Packages & Hotel Booking",
+    "titleTemplate": "%s | Keshari Travels",
+    "defaultDescription": "Book the best tour packages and hotels with Keshari Travels. Explore international and domestic destinations with personalized travel experiences.",
+    "defaultOgImage": "/images/og-default.jpg",
+    "siteUrl": "https://www.kesharitravels.com"
+  },
+  "analytics": {
+    "googleAnalyticsId": "UA-12345678-1",
+    "facebookPixelId": "1234567890"
+  },
+  "pages": {
+    "packages": {
+      "hero": {
+        "bg_image": "/images/img-lg.jpg",
+        "img": {
+          "sm": "https://res.cloudinary.com/dz07kiunk/image/upload/c_fill,g_auto,w_800,h_700,q_auto,f_auto/v1782871741/keshari-travels/media/file_gptxwe.jpg",
+          "md": "https://res.cloudinary.com/dz07kiunk/image/upload/c_fill,g_auto,w_1280,h_700,q_auto,f_auto/v1782871741/keshari-travels/media/file_gptxwe.jpg",
+          "lg": "https://res.cloudinary.com/dz07kiunk/image/upload/c_fill,g_auto,w_1920,h_900,q_auto,f_auto/v1782871741/keshari-travels/media/file_gptxwe.jpg"
+        },
+        "image": "/images/logo-white.jpeg",
+        "badge": "Best Deals Await",
+        "title": "Explore Our Packages",
+        "subtitle": "Whether you're looking for a quick weekend escape or a life-changing international journey, we have the perfect itinerary for you."
+      }
+    },
+    "hotels": {
+      "hero": {
+        "bg_image": "/images/img-lg.jpg",
+        "img": {
+          "sm": "https://res.cloudinary.com/dz07kiunk/image/upload/c_fill,g_auto,w_800,h_700,q_auto,f_auto/v1772174580/keshari-travels/media/file_shs1dv.jpg",
+          "md": "https://res.cloudinary.com/dz07kiunk/image/upload/c_fill,g_auto,w_1280,h_700,q_auto,f_auto/v1772174580/keshari-travels/media/file_shs1dv.jpg",
+          "lg": "https://res.cloudinary.com/dz07kiunk/image/upload/c_fill,g_auto,w_1920,h_900,q_auto,f_auto/v1772174580/keshari-travels/media/file_shs1dv.jpg"
+        },
+        "image": "/images/logo-white.jpeg",
+        "badge": "Premium Stays",
+        "title": "Luxury Hotels & Resorts",
+        "subtitle": "Book your stay at premium 3-star and 5-star properties with world-class amenities and breathtaking views."
+      }
+    },
+    "blogs": {
+      "hero": {
+        "bg_image": "/images/img-lg.jpg",
+        "img": {
+          "sm": "https://res.cloudinary.com/dz07kiunk/image/upload/c_fill,g_auto,w_800,h_700,q_auto,f_auto/v1780077194/keshari-travels/packages/file_a3qetq.jpg",
+          "md": "https://res.cloudinary.com/dz07kiunk/image/upload/c_fill,g_auto,w_1280,h_700,q_auto,f_auto/v1780077194/keshari-travels/packages/file_a3qetq.jpg",
+          "lg": "https://res.cloudinary.com/dz07kiunk/image/upload/c_fill,g_auto,w_1920,h_900,q_auto,f_auto/v1780077194/keshari-travels/packages/file_a3qetq.jpg"
+        },
+        "image": "/images/logo-white.jpeg",
+        "badge": "Travel Insights",
+        "title": "Travel Guides & Tips",
+        "subtitle": "Inspiration for your next adventure, tips for the road, and tales from the unknown corners of the world."
+      }
+    },
+    "about": {
+      "hero": {
+        "bg_image": "/images/img-lg.jpg",
+        "img": {
+          "sm": "https://res.cloudinary.com/dz07kiunk/image/upload/c_fill,g_auto,w_800,h_700,q_auto,f_auto/v1782871791/keshari-travels/media/file_dvshcd.jpg",
+          "md": "https://res.cloudinary.com/dz07kiunk/image/upload/c_fill,g_auto,w_1280,h_700,q_auto,f_auto/v1782871791/keshari-travels/media/file_dvshcd.jpg",
+          "lg": "https://res.cloudinary.com/dz07kiunk/image/upload/c_fill,g_auto,w_1920,h_900,q_auto,f_auto/v1782871791/keshari-travels/media/file_dvshcd.jpg"
+        },
+        "image": "/images/logo-white.jpeg",
+        "badge": "Our Story",
+        "title": "Explore the World with Keshari Travels",
+        "subtitle": "At Keshari Travels, we turn your travel dreams into reality. From personalized itineraries to comfortable stays, our goal is to make your journey truly memorable."
+      }
+    },
+    "career": {
+      "hero": {
+        "bg_image": "/images/img-lg.jpg",
+        "img": {
+          "sm": "https://res.cloudinary.com/dz07kiunk/image/upload/c_fill,g_auto,w_800,h_700,q_auto,f_auto/v1779937890/keshari-travels/packages/file_zd5kgi.jpg",
+          "md": "https://res.cloudinary.com/dz07kiunk/image/upload/c_fill,g_auto,w_1280,h_700,q_auto,f_auto/v1779937890/keshari-travels/packages/file_zd5kgi.jpg",
+          "lg": "https://res.cloudinary.com/dz07kiunk/image/upload/c_fill,g_auto,w_1920,h_900,q_auto,f_auto/v1779937890/keshari-travels/packages/file_zd5kgi.jpg"
+        },
+        "image": "/images/logo-white.jpeg",
+        "badge": "We're Hiring",
+        "title": "Join Our Mission",
+        "subtitle": "Help us redefine the travel experience. We are looking for passionate, innovative, and driven individuals to join our growing team."
+      }
+    }
+  },
+  "about": {
+    "mission": "At Keshari Travels, our mission is to make every journey effortless and unforgettable. We believe that travel is more than just visiting places—it's about creating experiences, cherishing memories, and exploring the world with comfort and ease. <br><br> Whether you're looking for a relaxing getaway, an adventure-packed trip, or a cultural immersion, we are here to provide seamless planning, personalized itineraries, and top-notch services. <br><br> Your journey, our expertise. Let's explore the world together!",
+    "vision": "To be the world's most trusted partner for personalized, premium travel experiences, connecting people with the authentic beauty of our planet.",
+    "values": [
+      "Customer Satisfaction",
+      "Integrity",
+      "Innovation",
+      "Sustainability",
+      "Teamwork"
+    ],
+    "founder": {
+      "name": "Chandan Keshari",
+      "role": "Founder & CEO",
+      "image": "./founder.jpeg",
+      "bio": "With over a decade of experience in the travel industry, Jigyashu has a passion for crafting unforgettable journeys. His vision is to make luxury travel accessible and personalized for every traveler.",
+      "description": "Hi, I'm Chandan Keshari, the heart and mind behind Keshari Travels. With a deep love for exploration and years of experience in the travel industry, my mission is to make every journey seamless and unforgettable. Whether it's a luxury escape or a budget-friendly adventure, we curate travel experiences that match your dreams. <br><br>From hassle-free bookings to expert travel insights, we ensure that your trips are safe, exciting, and filled with cherished memories. Let's make your next adventure extraordinary!"
+    },
+    "cofounder": {
+      "name": "Anjali Sharma",
+      "role": "Co-Founder",
+      "image": "/images/founder.jpg",
+      "bio": "Anjali brings a wealth of operational expertise and a deep understanding of customer needs. She is dedicated to ensuring every trip is seamless and memorable.",
+      "description": "Anjali's commitment to excellence and customer satisfaction has been instrumental in shaping Keshari Travels into a leading travel agency. Her focus on operational efficiency and personalized service ensures that every traveler has an exceptional experience."
+    }
+  }
+}

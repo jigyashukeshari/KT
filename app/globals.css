@@ -1,0 +1,218 @@
+@import "tailwindcss";
+
+@theme {
+  --background-image-gradient-radial: radial-gradient(var(--tw-gradient-stops));
+  --background-image-gradient-conic: conic-gradient(
+    from 180deg at 50% 50%,
+    var(--tw-gradient-stops)
+  );
+}
+
+:root {
+  /* ---------- Keshari design tokens ----------
+     One palette, one type scale, one spacing rhythm. Components should use
+     these instead of literal values. */
+
+  /* Neutrals: cool greys with a slight teal bias to sit with the brand */
+  --ink: #10262e;          /* headings, strong text */
+  --ink-2: #44575e;        /* body text (7.6:1 on white) */
+  --ink-3: #66787e;        /* meta, captions (4.7:1 on white) */
+  --line: #e2e9e8;         /* borders, dividers */
+  --surface: #ffffff;
+  --surface-2: #f4f7f6;    /* alternate section background */
+
+  /* Brand */
+  --brand: #004e64;        /* primary actions, links */
+  --brand-hover: #003b4d;
+  --brand-tint: #e6f0f2;   /* icon tiles, soft fills */
+  --leaf: #14a79e;         /* logo teal: focus rings, small accents */
+  --sun: #ffd166;          /* primary CTA on dark/photo backgrounds */
+  --saffron: #8a5a00;      /* eyebrow labels on light backgrounds */
+  --dark: #0c2f39;         /* the one dark surface (Nepal band, footer) */
+  --on-dark: #ffffff;
+  --on-dark-2: rgba(255, 255, 255, 0.78);
+  --on-dark-3: rgba(255, 255, 255, 0.6);
+
+  /* Type scale */
+  --font-display: var(--font-poppins), "Segoe UI", system-ui, sans-serif;
+  --font-body: var(--font-inter), "Segoe UI", system-ui, sans-serif;
+  --fs-h1: clamp(2.25rem, 4.4vw, 3.5rem);
+  --fs-h2: clamp(1.75rem, 2.8vw, 2.375rem);
+  --fs-h3: 1.125rem;
+  --fs-lead: 1.125rem;
+  --fs-body: 1rem;
+  --fs-small: 0.875rem;
+  --fs-eyebrow: 0.75rem;
+
+  /* Spacing rhythm */
+  --section-y: clamp(64px, 8vw, 104px);
+  --head-gap: clamp(28px, 3.5vw, 44px);  /* section header -> content */
+  --gap: 24px;
+
+  /* Shape and depth */
+  --radius-sm: 10px;
+  --radius: 16px;
+  --radius-pill: 999px;
+  --shadow-card: 0 1px 2px rgba(16, 38, 46, 0.04), 0 8px 24px rgba(16, 38, 46, 0.06);
+  --shadow-raised: 0 18px 44px rgba(16, 38, 46, 0.14);
+
+  /* Legacy names, mapped onto the tokens so existing pages follow along */
+  --bg-base: var(--surface-2);
+  --bg-alt: var(--surface);
+  --text-primary: var(--ink);
+  --text-secondary: var(--ink-2);
+  --text-light: #f8f9fa;
+  --accent-primary: var(--brand);
+  --accent-secondary: var(--sun);
+  --accent-hover: var(--brand-hover);
+
+  /* Layout */
+  --container-width: 1200px;
+  --header-height: 80px;
+
+  /* Shadows (legacy) */
+  --shadow-sm: 0 1px 2px rgba(16, 38, 46, 0.05);
+  --shadow-md: var(--shadow-card);
+  --shadow-lg: var(--shadow-raised);
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-smooth: 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--text-primary);
+  background: var(--bg-base);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: opacity var(--transition-fast);
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+}
+
+/* Utilities */
+.container {
+  width: 100%;
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Visible keyboard focus everywhere (mouse clicks don't trigger it) */
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 3px solid #14a79e;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Respect the system "reduce motion" setting */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+
+/* ---------- Shared section patterns ---------- */
+.section {
+  padding-block: var(--section-y);
+  background: var(--surface);
+}
+
+.section--alt {
+  background: var(--surface-2);
+}
+
+.section-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: var(--head-gap);
+}
+
+.section-head__text {
+  max-width: 640px;
+}
+
+.eyebrow {
+  display: block;
+  font-family: var(--font-body);
+  font-size: var(--fs-eyebrow);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--saffron);
+  margin-bottom: 10px;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: var(--fs-h2);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+  text-wrap: balance;
+}
+
+.section-sub {
+  margin-top: 12px;
+  font-size: var(--fs-lead);
+  line-height: 1.55;
+  color: var(--ink-2);
+}
+
+.section-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  font-weight: 600;
+  color: var(--brand);
+  white-space: nowrap;
+}
+
+.section-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+@media (max-width: 640px) {
+  .section-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+}

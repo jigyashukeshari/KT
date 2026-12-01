@@ -1,0 +1,276 @@
+.page {
+  padding-top: var(--header-height);
+  background-color: var(--bg-base);
+}
+
+.hero {
+  background: linear-gradient(135deg, #004e64 0%, #003b4d 100%);
+  color: #ffffff;
+  padding: 72px 0 56px;
+}
+
+.heroInner {
+  max-width: 760px;
+}
+
+.badge {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-secondary);
+  margin-bottom: 14px;
+}
+
+.heroTitle {
+  font-family: var(--font-poppins);
+  font-size: clamp(2rem, 4.5vw, 3rem);
+  font-weight: 700;
+  line-height: 1.15;
+  margin-bottom: 16px;
+}
+
+.heroText {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  opacity: 0.92;
+  margin-bottom: 24px;
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 12px;
+  margin-top: 36px;
+}
+
+.fact {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+
+.factLabel {
+  display: block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  opacity: 0.75;
+  margin-bottom: 4px;
+}
+
+.factValue {
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.section {
+  padding: 56px 0 8px;
+}
+
+.sectionTitle {
+  font-family: var(--font-poppins);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 12px;
+}
+
+.lead {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: var(--text-secondary);
+  max-width: 760px;
+  margin-bottom: 28px;
+}
+
+.packageGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.placeGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.place {
+  background: var(--bg-alt);
+  border: 1px solid #e5e9eb;
+  border-radius: 12px;
+  padding: 22px;
+}
+
+.placeName {
+  font-family: var(--font-poppins);
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--accent-primary);
+  margin-bottom: 4px;
+}
+
+.placeMeta {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin-bottom: 10px;
+}
+
+.place p,
+.place li {
+  color: var(--text-secondary);
+  line-height: 1.65;
+}
+
+.place ul {
+  list-style: disc;
+  padding-left: 18px;
+  margin-top: 8px;
+}
+
+.prose {
+  max-width: 820px;
+  color: var(--text-secondary);
+  line-height: 1.75;
+}
+
+.prose h3 {
+  font-family: var(--font-poppins);
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 24px 0 8px;
+}
+
+.prose ul {
+  list-style: disc;
+  padding-left: 20px;
+  margin: 8px 0 12px;
+}
+
+.prose li {
+  margin-bottom: 6px;
+}
+
+.seasonTable {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--bg-alt);
+  border-radius: 12px;
+  overflow: hidden;
+  font-size: 0.95rem;
+}
+
+.tableWrap {
+  overflow-x: auto;
+  margin-top: 8px;
+}
+
+.seasonTable th,
+.seasonTable td {
+  text-align: left;
+  padding: 12px 16px;
+  border-bottom: 1px solid #e5e9eb;
+  vertical-align: top;
+}
+
+.seasonTable th {
+  background: #f1f5f6;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.callout {
+  background: #fff8e6;
+  border-left: 4px solid var(--accent-secondary);
+  border-radius: 8px;
+  padding: 18px 20px;
+  margin-top: 16px;
+}
+
+.faqList {
+  max-width: 820px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.faq {
+  background: var(--bg-alt);
+  border: 1px solid #e5e9eb;
+  border-radius: 10px;
+  padding: 16px 20px;
+}
+
+.faq summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--text-primary);
+  font-size: 1.05rem;
+}
+
+.faq p {
+  margin-top: 10px;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+.guideList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.guideLink {
+  color: var(--accent-primary);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.cta {
+  margin: 56px 0 72px;
+  background: var(--accent-primary);
+  color: #ffffff;
+  border-radius: 16px;
+  padding: 36px 32px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ctaTitle {
+  font-family: var(--font-poppins);
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+@media (max-width: 640px) {
+  .hero {
+    padding: 48px 0 40px;
+  }
+
+  .cta {
+    padding: 28px 20px;
+  }
+}
+
+.hero .heroOutline {
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+.hero .heroOutline:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
